@@ -55,11 +55,9 @@ Then copy or symlink `skills/<skill-name>` to your preferred location (see [Agen
 
 ## Available Skills
 
-> No skills have been published yet — add new skills under [`skills/`](skills/) and list them here!
-
 | Skill | Description | Path |
 | :--- | :--- | :--- |
-| *Coming soon* | *Add your first skill using [`templates/skill-template`](templates/skill-template/SKILL.md)* | `skills/` |
+| **infographic-designer** | Designs publication-grade, non-AI-looking HTML infographics exported to high-DPI PNG and vector PDF, with multi-page site crawling, Python image preprocessing, vision iteration, and an adversarial review loop. | [`skills/infographic-designer`](skills/infographic-designer/SKILL.md) |
 
 ---
 
